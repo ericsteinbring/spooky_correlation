@@ -16,6 +16,7 @@ You are free to use and modify this code as you wish.  If you do so, please cite
 Steinbring, E., "Detectability of Spooky Quasar-Flux Correlation on the Sky", Galaxies, 2026
 
 <p align="center">
-  <img src="figure_residual_distribution.jpg" alt="Figure showing the residual distribution of correlations, for the default settings." height="300">
-  <img src="figure_probability_calculation.jpg" alt="Figure showing the probability distribution with angular separation, for the default settings." height="300">
+  <img src="figure_bell_versus_quantum_correlation.jpg" alt="The relationship between angular separation and theoretical correlated differences." height="300">
+  <img src="figure_residual_distribution.jpg" alt="The residual distribution of correlations, for the code's default settings." height="300">
+  <img src="figure_probability_calculation.jpg" alt="Probability distribution with angular separation, for the code's default settings." height="300">
 </p>
