@@ -13,7 +13,7 @@ And hit "enter."  It will generate the simulated distribution of flux-difference
 
 You are free to use and modify this code as you wish.  If you do so, please cite:
 
-Steinbring, E., "Detectability of Spooky Quasar-Flux Correlation on the Sky", Galaxies, 2026
+Steinbring, E., "Detectability of Spooky Quasar-Flux Correlation on the Sky", Galaxies, 2026 [https://arxiv.org/abs/2611.38188]
 
 <p align="center">
   <img src="figure_bell_versus_quantum_correlation.jpg" alt="The relationship between angular separation and theoretical correlated differences." height="300">
