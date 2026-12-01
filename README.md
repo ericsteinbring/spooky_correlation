@@ -14,3 +14,7 @@ And hit "enter."  It will generate the simulated distribution of flux-difference
 You are free to use and modify this code as you wish.  If you do so, please cite:
 
 Steinbring, E., "Detectability of Spooky Quasar-Flux Correlation on the Sky", Galaxies, 2026
+
+<p align="center">
+  <img src="figure_probability_distribution.jpg" alt="Figure showing the probability distribution of correlations, for the default settings." width="500">
+</p>
